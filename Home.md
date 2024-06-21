@@ -3,6 +3,8 @@ Welcome to the TIL wiki!
 
 # 알고리즘
 
+# 자료구조
+
 # 수학공식
 
 # Git Commands
